@@ -25,9 +25,9 @@ Updated 2026-12-21. **Phase 1, wireframe:** built and running locally, waiting f
 
 ## Archive gaps and likely typos
 
-Text came from public captures of the old site, mostly September 2026.
+Text came from public captures of the old site, mostly September 2026. The full copy is in `Backup 09-2026/` (local only).
 
-- 2020–21 (MC36): no roster found yet.
+- 2020–21 (MC36): not confirmed. In February 2021 the old site still showed the same 20 people as 2019–20, which may just mean nobody updated it. Ask an alum.
 - 2019–20 (MC35): missing from the old archive; recovered from a March 2020 capture.
 - 2007–08 (MC23): the old archive repeated 2008–09 almost exactly, so this uses the older site's list. An alum should confirm both.
 - 1996–97 (MC12): Jess Green was listed twice; one removed.
