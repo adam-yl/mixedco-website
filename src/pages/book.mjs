@@ -26,7 +26,7 @@ export default function book({ content, note }) {
     <label>Anything else we should know? <textarea name="Details" rows="4" placeholder="Number of guests, song requests, budget"></textarea></label>
     <button class="button" type="submit">Write the email</button>
     <p class="small">This opens your email app with the details filled in. You can also write to ${mail(site.emails.bookings)} yourself.</p>
-    ${note('Opening an email costs nothing and needs no server. If you would rather have a form that sends by itself, that can be added when we set up Cloudflare.')}
+    ${note('Opening an email costs nothing and needs no server. Adam confirmed this approach.')}
   </form>
   <div>
     ${photo('Group performing at a client’s event')}

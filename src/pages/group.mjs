@@ -11,7 +11,7 @@ export default function group({ content, note }) {
 <section class="wrap page-head">
   <h1>The group</h1>
   <p class="lead">${esc(members.years)}, our ${members.mc}${ordinal(members.mc)} generation. We call it MC${members.mc}.</p>
-  ${note('This is the 2025–26 roster from the old site. It needs the 2026–27 members (MC42), and MC41 then moves to the alumni page.')}
+  ${note('Roster from Adam, December 2026. Headshots for the six new members are still needed.')}
 </section>
 ${each(byVoice, ([voice, list]) => `
 <section class="wrap voice">

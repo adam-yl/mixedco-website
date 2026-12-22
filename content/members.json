@@ -1,53 +1,11 @@
 {
-  "years": "2025–2026",
-  "mc": 41,
+  "years": "2026–2027",
+  "mc": 42,
   "members": [
-    {
-      "name": "Sam Arias",
-      "year": "’27",
-      "voice": "Alto",
-      "photo": ""
-    },
-    {
-      "name": "Grace Bedia",
-      "year": "’27",
-      "voice": "Alto",
-      "photo": ""
-    },
     {
       "name": "Gigi Boostanfar",
       "year": "’28",
       "voice": "Soprano",
-      "photo": ""
-    },
-    {
-      "name": "Nick Buckovich",
-      "year": "’26",
-      "voice": "Baritone",
-      "photo": ""
-    },
-    {
-      "name": "Kyle Hon Chan",
-      "year": "’28",
-      "voice": "Tenor",
-      "photo": ""
-    },
-    {
-      "name": "Cheery Chen",
-      "year": "’27",
-      "voice": "Alto",
-      "photo": ""
-    },
-    {
-      "name": "Sophie Cline",
-      "year": "’26",
-      "voice": "Soprano",
-      "photo": ""
-    },
-    {
-      "name": "Noah Dang",
-      "year": "’26",
-      "voice": "Bass",
       "photo": ""
     },
     {
@@ -57,27 +15,57 @@
       "photo": ""
     },
     {
-      "name": "Dylan Frake",
+      "name": "Angelina Sorensen",
+      "year": "’28",
+      "voice": "Soprano",
+      "photo": ""
+    },
+    {
+      "name": "Eleanor Iverson",
+      "year": "’30",
+      "voice": "Soprano",
+      "photo": ""
+    },
+    {
+      "name": "Alia Saphier",
       "year": "’29",
+      "voice": "Soprano",
+      "photo": ""
+    },
+    {
+      "name": "Sam Arias",
+      "year": "’27",
+      "voice": "Alto",
+      "photo": ""
+    },
+    {
+      "name": "Rachel Youngwood",
+      "year": "’28",
+      "voice": "Alto",
+      "photo": ""
+    },
+    {
+      "name": "Eliana Kim",
+      "year": "’30",
+      "voice": "Alto",
+      "photo": ""
+    },
+    {
+      "name": "Lisa Pan",
+      "year": "’30",
+      "voice": "Alto",
+      "photo": ""
+    },
+    {
+      "name": "Kyle Hon Chan",
+      "year": "’28",
       "voice": "Tenor",
       "photo": ""
     },
     {
-      "name": "Edwin Hernandez",
+      "name": "Dylan Frake",
       "year": "’29",
-      "voice": "Bass",
-      "photo": ""
-    },
-    {
-      "name": "Joseph Ho",
-      "year": "’28",
-      "voice": "Baritone",
-      "photo": ""
-    },
-    {
-      "name": "Ivan Ho",
-      "year": "’29",
-      "voice": "Baritone",
+      "voice": "Tenor",
       "photo": ""
     },
     {
@@ -93,21 +81,33 @@
       "photo": ""
     },
     {
-      "name": "Charlie Lyerly",
-      "year": "’27",
-      "voice": "Bass, Percussion",
+      "name": "Joseph Ho",
+      "year": "’28",
+      "voice": "Baritone",
       "photo": ""
     },
     {
-      "name": "Angelina Sorensen",
-      "year": "’28",
-      "voice": "Soprano",
+      "name": "Ivan Ho",
+      "year": "’29",
+      "voice": "Baritone",
       "photo": ""
     },
     {
-      "name": "Rachel Youngwood",
+      "name": "Sidh Shroff",
       "year": "’28",
-      "voice": "Alto",
+      "voice": "Baritone",
+      "photo": ""
+    },
+    {
+      "name": "Aditya Shivakumar",
+      "year": "’30",
+      "voice": "Baritone",
+      "photo": ""
+    },
+    {
+      "name": "Edwin Hernandez",
+      "year": "’29",
+      "voice": "Bass",
       "photo": ""
     }
   ]

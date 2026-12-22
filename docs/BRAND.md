@@ -3,9 +3,9 @@
 What we know so far. Add to this as more turns up in `Branding/`.
 
 - **Colours:** black, white and "a splash of red" (the group's own words, and what it wears to perform). The red is `#B00214`, from the old site.
-- **Wordmark:** the handwritten "Mixed Company", in red and in white. The files are 800 px wide PNGs; an SVG would stay sharp at any size.
-- **Round emblem:** wordmark and "1985" inside a ring. There are three versions, with a scalloped ring or a ring of diamonds. The group should pick one.
-- **Clef mark:** a treble clef joined to a bass clef, white on red. `logo.jpg` is a screenshot with parts of an app behind it, so it needs redrawing before use.
+- **Official logo:** `mc_logo`, the handwritten "Mixed Company" wordmark, in red and in white (`mc_logo_white`). Confirmed by Adam, 2026-12-21. The files are 800 px wide PNGs; an SVG would stay sharp at any size.
+- **Round emblem:** wordmark and "1985" inside a ring. There are three versions, with a scalloped ring or a ring of diamonds. Not the official logo.
+- **Clef mark:** a treble clef joined to a bass clef, white on red. `logo.jpg` is a screenshot with parts of an app behind it, so do not use that file. The old site used a clean version inside a diamond (see the local backup).
 - **Old site font:** Montserrat.
 - **Voice:** friendly and a little cheeky ("co-mmitment"), professional when talking to clients.
 

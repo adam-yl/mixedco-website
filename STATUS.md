@@ -1,6 +1,6 @@
 # Status
 
-Updated 2026-12-21. **Phase 1, wireframe:** built and running locally, waiting for Adam's review.
+Updated 2026-12-21. **Phase 1, wireframe:** information approved by Adam. Next is the visual redesign.
 
 ## Urgent
 
@@ -8,20 +8,20 @@ Updated 2026-12-21. **Phase 1, wireframe:** built and running locally, waiting f
 
 ## Phases
 
-1. Wireframe: agree on pages, order and wording. *(now)*
+1. Wireframe: agree on pages, order and wording. *(done)*
 2. Content: this year's group, photos, missing rosters.
-3. Visual design.
+3. Visual design. *(next)*
 4. Hosting on Cloudflare, then the domain.
 5. Handover guide and portfolio entry.
 
 ## Needs an answer from the group
 
-- Current members for 2026–27 (MC42). The old site still shows 2025–26 (MC41).
-- This year's officers, and emails for the group and alumni coordinators.
+- Headshots for Eleanor Iverson, Alia Saphier, Eliana Kim, Lisa Pan, Sidh Shroff and Aditya Shivakumar.
+- Repertoire: some listed soloists (Nick Buckovich) are not in the 2026–27 group.
+- This year's officers (Grace Bedia is listed but is not in the 2026–27 group), and emails for the group and alumni coordinators.
 - Which audition form is right: the old home page linked to two.
 - Booking details: set length, starting price, travel range, equipment, past clients to name.
 - Album count: the old site says 16 but lists 17. The new site gives no number.
-- Permission from members to show their photos on a public site and in a public repo.
 
 ## Archive gaps and likely typos
 
