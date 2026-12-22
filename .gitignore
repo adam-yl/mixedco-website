@@ -9,3 +9,6 @@ node_modules/
 # Local copy of the old Weebly site. It holds members' photos and unedited
 # history, so it stays off GitHub.
 Backup 09-2026/
+
+# Account and domain notes for officers only
+Private/
