@@ -16,9 +16,9 @@ Updated 2026-12-21. **Phase 1, wireframe:** information approved by Adam. Next i
 
 ## Needs an answer from the group
 
-- Headshots for Eleanor Iverson, Alia Saphier, Eliana Kim, Lisa Pan, Sidh Shroff and Aditya Shivakumar.
-- Repertoire: some listed soloists (Nick Buckovich) are not in the 2026–27 group.
-- This year's officers (Grace Bedia is listed but is not in the 2026–27 group), and emails for the group and alumni coordinators.
+- Headshots for Eleanor Iverson, Alia Saphier, Eliana Kim, Lisa Pan, Sidh Shroff and Aditya Shivakumar. Not shot yet; Adam will send them.
+- Repertoire is last year's. Adam will update it once the site is up; leave it as is until then, including Nick Buckovich's solos.
+- Who alumni should contact: no Reunion & Alumni Coordinator this year, so the site points them to contact@mixedco.com.
 - Which audition form is right: the old home page linked to two.
 - Booking details: set length, starting price, travel range, equipment, past clients to name.
 - Album count: the old site says 16 but lists 17. The new site gives no number.

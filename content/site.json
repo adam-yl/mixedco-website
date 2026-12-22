@@ -63,6 +63,11 @@
       "email": "director@mixedco.com"
     },
     {
+      "role": "Assistant Music Directors",
+      "name": "Mia Grace Davis & Dylan Frake",
+      "email": "director@mixedco.com"
+    },
+    {
       "role": "Business Manager",
       "name": "Rachel Youngwood",
       "email": "business@mixedco.com"
@@ -73,19 +78,9 @@
       "email": "finance@mixedco.com"
     },
     {
-      "role": "Group Coordinators",
-      "name": "Dylan Frake & Edwin Hernandez",
-      "email": ""
-    },
-    {
       "role": "Marketing Manager",
       "name": "Adam Liao",
       "email": "marketing@mixedco.com"
-    },
-    {
-      "role": "Assistant Music Director",
-      "name": "Dylan Frake",
-      "email": "director@mixedco.com"
     },
     {
       "role": "Performance Manager",
@@ -93,8 +88,13 @@
       "email": "performance@mixedco.com"
     },
     {
-      "role": "Reunion & Alumni Coordinator",
-      "name": "Grace Bedia",
+      "role": "Group Coordinators",
+      "name": "Edwin Hernandez & Dylan Frake",
+      "email": ""
+    },
+    {
+      "role": "Social Chair",
+      "name": "Edwin Hernandez",
       "email": ""
     }
   ]

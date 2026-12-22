@@ -14,7 +14,7 @@ export default function contact({ content, note }) {
   <div>
     <h2>Officers</h2>
     <dl class="officers">${each(site.officers, (o) => `<div><dt>${esc(o.role)}</dt><dd>${esc(o.name)}${o.email ? `<br>${mail(o.email)}` : ''}</dd></div>`)}</dl>
-    ${note('Officers from the old site. Please check them against this year’s list.')}
+    ${note('Officers for 2026–27, from Adam. The coordinators and social chair have no email address listed.')}
   </div>
   <div>
     <h2>Mail</h2>
