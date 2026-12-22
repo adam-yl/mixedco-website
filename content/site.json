@@ -1,0 +1,101 @@
+{
+  "name": "Stanford Mixed Company",
+  "tagline": "Stanford’s oldest all-gender, all-genre a cappella group",
+  "founded": 1985,
+  "url": "https://mixedco.com",
+  "emails": {
+    "bookings": "bookings@mixedco.com",
+    "general": "contact@mixedco.com"
+  },
+  "mail": [
+    "Stanford Mixed Company",
+    "P.O. Box 19560",
+    "Stanford, CA 94309"
+  ],
+  "social": {
+    "Instagram": "https://www.instagram.com/stanfordmixedco/",
+    "YouTube": "https://www.youtube.com/@StanfordMixedCompany",
+    "Facebook": "https://www.facebook.com/mixedco/"
+  },
+  "listen": {
+    "Spotify": "https://open.spotify.com/artist/2W6zg3XdtRCYc7DStZTFAq",
+    "Apple Music": "https://music.apple.com/us/artist/stanford-mixed-company/4165885"
+  },
+  "videos": [
+    {
+      "title": "2023 ICCA Semifinals",
+      "id": "ob9kf-mOKro"
+    },
+    {
+      "title": "Cherry",
+      "id": "vwMClkQk_dc"
+    }
+  ],
+  "events": [
+    "Weddings",
+    "Corporate parties",
+    "Holiday events",
+    "Dinners",
+    "Schools",
+    "Retirement homes"
+  ],
+  "shows": [
+    {
+      "name": "Love Sucks",
+      "when": "February",
+      "text": "Our anti-Valentine’s Day show, every year since 1988."
+    },
+    {
+      "name": "Spring Show",
+      "when": "May",
+      "text": "The full-length concert that closes our year."
+    },
+    {
+      "name": "Spring Tour",
+      "when": "Spring break",
+      "text": "We take the group on the road. Past stops include New Orleans, Boston, Los Angeles and Hawaii."
+    }
+  ],
+  "officers": [
+    {
+      "role": "Music Director",
+      "name": "Ivan Ho",
+      "email": "director@mixedco.com"
+    },
+    {
+      "role": "Business Manager",
+      "name": "Rachel Youngwood",
+      "email": "business@mixedco.com"
+    },
+    {
+      "role": "Financial Officer",
+      "name": "Adam Liao",
+      "email": "finance@mixedco.com"
+    },
+    {
+      "role": "Group Coordinators",
+      "name": "Dylan Frake & Edwin Hernandez",
+      "email": ""
+    },
+    {
+      "role": "Marketing Manager",
+      "name": "Adam Liao",
+      "email": "marketing@mixedco.com"
+    },
+    {
+      "role": "Assistant Music Director",
+      "name": "Dylan Frake",
+      "email": "director@mixedco.com"
+    },
+    {
+      "role": "Performance Manager",
+      "name": "Gigi Boostanfar",
+      "email": "performance@mixedco.com"
+    },
+    {
+      "role": "Reunion & Alumni Coordinator",
+      "name": "Grace Bedia",
+      "email": ""
+    }
+  ]
+}

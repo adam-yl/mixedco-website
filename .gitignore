@@ -1,0 +1,11 @@
+.DS_Store
+dist/
+node_modules/
+.env*
+.dev.vars
+.wrangler/
+.claude/settings.local.json
+
+# Local copy of the old Weebly site. It holds members' photos and unedited
+# history, so it stays off GitHub.
+Backup 09-2026/

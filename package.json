@@ -1,0 +1,13 @@
+{
+  "name": "mixedco-website",
+  "version": "0.1.0",
+  "description": "Website of Stanford Mixed Company, an all-gender, all-genre a cappella group",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node --watch serve.mjs",
+    "build": "node build.mjs",
+    "test": "node --test"
+  }
+}

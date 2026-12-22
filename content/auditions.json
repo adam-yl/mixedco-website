@@ -1,0 +1,47 @@
+{
+  "status": "closed",
+  "season": "2027–2028",
+  "signupUrl": "https://forms.gle/sT74DjR3AegYc3Cg7",
+  "dates": "Dates to be announced",
+  "location": "Location to be announced",
+  "prepare": [
+    {
+      "title": "Sign up for a slot",
+      "text": "Slots are 10 minutes long. Arrive 10 minutes early to fill out a short form and meet some of the group."
+    },
+    {
+      "title": "Choose a song",
+      "text": "Prepare about one minute of any song you love. Members have auditioned with top-40 hits, classic rock, choral hymns and “Happy Birthday.” If you beatbox, bring that too."
+    },
+    {
+      "title": "Bring an object",
+      "text": "Pick something with a story behind it. This one is purely so we can get to know you."
+    }
+  ],
+  "audition": [
+    {
+      "title": "Warm-ups",
+      "text": "You sing a few scales with the piano so we can hear your range."
+    },
+    {
+      "title": "Pitch recall",
+      "text": "We play short sequences of notes and you sing them back."
+    },
+    {
+      "title": "Harmony",
+      "text": "We play a chord and you sing a note in it other than the root."
+    },
+    {
+      "title": "Rhythm",
+      "text": "You clap back a few rhythms."
+    },
+    {
+      "title": "Your song",
+      "text": "Your solo. Sing the song you most love to perform."
+    },
+    {
+      "title": "Your object",
+      "text": "Tell us its story, and you’re done."
+    }
+  ]
+}
