@@ -1,10 +1,14 @@
 # Status
 
-Updated 2026-12-21. **Phase 1, wireframe:** information approved by Adam. Next is the visual redesign.
+Updated 2026-12-21. **Wireframe done and approved for content. Paused** until the domain is sorted out; the visual redesign can start any time.
 
-## Urgent
+## Pick up here
 
-- Domain renewal: handled privately by the officers.
+1. **Domain:** handled privately by the officers. Claude: read `Private/domain-recovery.md` (local only) and ask Adam what was found.
+2. **Redesign:** Adam wants to rework much of the look. Ask for two or three sites Adam likes and what to change. The old site's stage photos and diamond clef logo are in `Backup 09-2026/`.
+3. **Hosting:** once the domain is settled, follow `docs/MIGRATION.md`.
+
+To see the wireframe: `npm run dev`, then http://localhost:4180. Code: https://github.com/adam-yl/mixedco-website (public).
 
 ## Phases
 
