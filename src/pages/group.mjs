@@ -1,24 +1,29 @@
-import { esc, each, photo } from '../html.mjs';
-import { VOICES } from '../content.mjs';
+import { esc, picture, ask, LOOK } from '../html.mjs';
+import { staff } from '../staff.mjs';
+import { pastGroups } from '../past-groups.mjs';
 
 export default function group({ content, note }) {
-  const { members } = content;
-  const byVoice = VOICES.map((v) => [v, members.members.filter((m) => m.voice.startsWith(v))]).filter(([, list]) => list.length);
+  const { members, site } = content;
+  const missing = members.members.filter((m) => !m.photo);
   return {
     title: 'The group',
-    description: `The current members of Stanford Mixed Company, ${members.years}.`,
+    description: `The members of Stanford Mixed Company, ${members.years}, and every past group back to 1985.`,
+    pageClass: 'look',
+    head: `${LOOK}
+<link rel="stylesheet" href="/group.css">`,
     body: `
-<section class="wrap page-head">
-  <h1>The group</h1>
-  <p class="lead">${esc(members.years)}, our ${members.mc}${ordinal(members.mc)} generation. We call it MC${members.mc}.</p>
-  ${note('Roster from Adam, December 2026. Headshots for the six new members are still needed.')}
+<section class="group-photo" data-tone="stage">
+  ${picture('group', [1000, 2000], 'The group in red dresses, white shirts and red ties, arms around each other under the Mixed Company banner', true)}
+  <div class="group-text">
+    <h1>The group</h1>
+    <p>${esc(members.years)}, our ${members.mc}${ordinal(members.mc)} generation: MC${members.mc}.</p>
+  </div>
 </section>
-${each(byVoice, ([voice, list]) => `
-<section class="wrap voice">
-  <h2>${voice}</h2>
-  <ul class="members">${each(list, (m) => `<li>${photo('Headshot', 'portrait')}<strong>${esc(m.name)}</strong><span>${esc(m.year)}${m.voice === voice ? '' : `, ${esc(m.voice.slice(voice.length + 2).toLowerCase())}`}</span></li>`)}</ul>
-</section>`)}
-<section class="wrap"><p><a href="/alumni/">See every group since 1985</a></p></section>`,
+${staff(members.members, missing.length ? note(`Headshots still needed: ${missing.map((m) => m.name).join(', ')}.`) : '')}
+<section class="dark rises" data-tone="dark">
+  ${pastGroups(content, note)}
+</section>
+${ask(site)}`,
   };
 }
 

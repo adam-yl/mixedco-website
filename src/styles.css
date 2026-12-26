@@ -1,5 +1,6 @@
 /* Wireframe styles: greyscale, with the group's red kept for the logo and main
    actions. Type, photos and finish come in the design phase. */
+@font-face { font-family: "Mona Sans"; src: url("/assets/mona-sans.woff2") format("woff2"); font-weight: 200 900; font-stretch: 75% 125%; font-display: swap; }
 :root {
   --red: #b00214;          /* from the logo and the old site */
   --ink: #111;
@@ -7,6 +8,7 @@
   --line: #c9c9c9;
   --box: #e4e4e4;
   --paper: #fff;
+  --film: #efe2c9;         /* warm photo paper, behind the light sections */
   --gap: clamp(1.25rem, 3vw, 2.5rem);
   --edge: clamp(1.25rem, 5vw, 4rem);
   --section: clamp(3rem, 7vw, 6rem);
@@ -50,10 +52,11 @@ p { max-width: 38em; }
 .season-bar { max-width: none; padding: .65rem var(--edge); background: var(--red); color: #fff; text-align: center; }
 .season-bar a:hover { color: #fff; }
 .site-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; padding: 1rem var(--edge); border-bottom: 1px solid var(--line); }
-.wordmark img { width: clamp(9rem, 16vw, 12.5rem); }
-.site-header nav { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2rem); }
-.site-header nav a:not(.button) { text-decoration: none; padding: .5rem 0; }
-.site-header nav a:not(.button)[aria-current] { box-shadow: inset 0 -2px var(--red); }
+.wordmark { color: var(--red); }
+.wordmark svg { display: block; width: clamp(9rem, 16vw, 12.5rem); }
+.site-header nav { margin-left: auto; display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2rem); }
+.site-header nav a { text-decoration: none; padding: .5rem 0; }
+.site-header nav a[aria-current] { box-shadow: inset 0 -2px var(--red); }
 .menu-button { display: none; }
 
 .photo { display: grid; place-items: center; width: 100%; aspect-ratio: 3 / 2; padding: 1rem; border: 1px solid var(--line); color: var(--mid); text-align: center; font-size: .875rem; line-height: 1.3;
@@ -75,7 +78,7 @@ p { max-width: 38em; }
 .video { display: block; }
 .video .photo { aspect-ratio: 16 / 9; }
 .video > span { display: block; margin-top: .6rem; }
-.shows { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
+.shows { display: grid; grid-template-columns: repeat(auto-fit, minmax(max(14rem, 21%), 1fr)); gap: var(--gap); }
 .shows h3 { margin-top: .9rem; }
 .shows .when { margin-bottom: .3rem; }
 
@@ -130,6 +133,22 @@ input, select, textarea { display: block; width: 100%; min-height: 2.9rem; margi
 .site-footer a:hover { color: #fff; text-decoration-thickness: 2px; }
 .site-footer :focus-visible { outline-color: #fff; }
 
+/* The diamond that covers the screen between pages. site.js adds .leaving and .arriving. */
+.wipe { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; visibility: hidden; pointer-events: none; background: url("/assets/grain.webp"), var(--red); background-blend-mode: soft-light; color: #fff; }
+.wipe svg { width: min(70vw, 70vh); }
+.leaving .wipe { visibility: visible; pointer-events: auto; animation: diamond-grow .6s cubic-bezier(.65, 0, .35, 1) both; }
+.arriving .wipe { visibility: visible; animation: diamond-open .7s .08s cubic-bezier(.65, 0, .35, 1) both; }
+@keyframes diamond-grow {
+  from { clip-path: polygon(50% 50%, 50% 50%, 50% 50%, 50% 50%); }
+  to { clip-path: polygon(50% calc(-52vw - 2vh), calc(100% + 52vh) 50%, 50% calc(100% + 52vw + 2vh), -52vh 50%); }
+}
+/* The same diamond as a hole in the red, growing until no red is left */
+@keyframes diamond-open {
+  from { clip-path: polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, 50% 50%, 50% 50%, 50% 50%, 50% 50%, 50% 50%); }
+  to { clip-path: polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, 50% calc(-52vw - 2vh), calc(100% + 52vh) 50%, 50% calc(100% + 52vw + 2vh), -52vh 50%, 50% calc(-52vw - 2vh)); }
+}
+@media (prefers-reduced-motion: reduce) { .wipe { display: none; } }
+
 /* Local preview only */
 .wf-note { max-width: 52rem; padding: .6rem .8rem; border: 1px dashed #2457c5; color: #1d469e; background: #f1f5ff; font-size: .875rem; line-height: 1.45; }
 .wf-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.5rem; padding: .5rem 1rem; background: #1d469e; color: #fff; font-size: .875rem; }
@@ -140,9 +159,11 @@ input, select, textarea { display: block; width: 100%; min-height: 2.9rem; margi
 @media (max-width: 52rem) {
   .menu-button { display: block; padding: .6rem 1rem; border: 1px solid var(--ink); background: none; color: var(--ink); font: inherit; }
   .site-header { flex-wrap: wrap; }
-  .site-header nav { flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; }
-  .site-header nav a:not(.button) { padding: .8rem 0; border-bottom: 1px solid var(--line); }
-  .site-header nav .button { margin-top: 1rem; text-align: center; }
+  .menu-button { margin-left: auto; }
+  .site-header nav { order: 1; flex-basis: 100%; flex-direction: column; align-items: stretch; gap: 0; }
+  .site-header nav a { padding: .8rem 0; border-bottom: 1px solid var(--line); }
+  .site-header { gap: 1rem .75rem; }
+  .header-book { padding: .6rem 1rem; }
   .menu-button[aria-expanded="false"] + nav { display: none; }
   .split, .videos, .voice, .year { grid-template-columns: 1fr; }
   .shows { grid-template-columns: 1fr; }

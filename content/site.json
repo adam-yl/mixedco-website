@@ -24,13 +24,30 @@
   "videos": [
     {
       "title": "2023 ICCA Semifinals",
-      "id": "ob9kf-mOKro"
+      "id": "ob9kf-mOKro",
+      "still": "video-icca.webp"
     },
     {
       "title": "Cherry",
-      "id": "vwMClkQk_dc"
+      "id": "vwMClkQk_dc",
+      "still": "video-cherry.webp",
+      "text": "Rina Sawayama’s song, from our 2022 ICCA set. Released as a single on September 15, 2023. Arranged by Zoey Hu, Eric Hatch and Natalie Stiner."
     }
   ],
+  "release": {
+    "title": "Skipping Beats",
+    "released": "June 1, 2024",
+    "songs": [
+      "Goodnight and Go",
+      "Erase Me",
+      "Bad"
+    ],
+    "cover": "release-cover.webp",
+    "listen": {
+      "Spotify": "https://open.spotify.com/album/10wQXnLgR660gzDQus4YcI",
+      "Apple Music": "https://music.apple.com/us/album/skipping-beats-single/1743046135"
+    }
+  },
   "events": [
     "Weddings",
     "Corporate parties",
@@ -39,21 +56,56 @@
     "Schools",
     "Retirement homes"
   ],
+  "bookPhotos": [
+    {
+      "photo": "hear-us-sing-1400.webp",
+      "alt": "A singer in the middle of a big note, with the rest of the group singing around them in front of red tinsel"
+    },
+    {
+      "photo": "diamond-group.webp",
+      "alt": "The group in red dresses, white shirts and red ties, arms around each other"
+    },
+    {
+      "photo": "diamond-love-sucks.webp",
+      "alt": "Singers in a line at Love Sucks with arms on each other’s shoulders"
+    },
+    {
+      "photo": "diamond-fall-show.webp",
+      "alt": "The group singing with arms raised in front of a full room"
+    },
+    {
+      "photo": "diamond-spring-show.webp",
+      "alt": "The group in pink and white, laughing together on stage"
+    }
+  ],
   "shows": [
+    {
+      "name": "Fall Alumni Show",
+      "when": "November",
+      "text": "Part concert, part reunion with our alumni.",
+      "photo": "show-fall-alumni.webp",
+      "photoAlt": "The group in red dresses, white shirts and red ties, arms raised, singing to a full room"
+    },
     {
       "name": "Love Sucks",
       "when": "February",
-      "text": "Our anti-Valentine’s Day show, every year since 1988."
-    },
-    {
-      "name": "Spring Show",
-      "when": "May",
-      "text": "The full-length concert that closes our year."
+      "text": "Our anti-Valentine’s Day show, every year since 1988.",
+      "photo": "show-love-sucks.webp",
+      "photoAlt": "Singers in a line with arms on each other’s shoulders, in front of red tinsel and paper hearts"
     },
     {
       "name": "Spring Tour",
       "when": "Spring break",
-      "text": "We take the group on the road. Past stops include New Orleans, Boston, Los Angeles and Hawaii."
+      "text": "We take the group on the road before our Spring Show. Past stops include New Orleans, Boston, Los Angeles and Hawaii.",
+      "photo": "show-spring-tour.webp",
+      "photoAlt": "The group posing together in front of the Parthenon in Athens"
+    },
+    {
+      "name": "Spring Show",
+      "when": "May",
+      "text": "The full-length concert that closes our year.",
+      "photo": "show-spring.webp",
+      "photoAlt": "The group in pink and white, laughing together on stage with flowers"
     }
   ],
   "officers": [

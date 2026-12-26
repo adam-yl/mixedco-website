@@ -1,0 +1,139 @@
+/* The look shared by every finished page: colours, headlines, buttons, header, film grain,
+   videos and the soft change between sections. A page uses it with pageClass 'look'. */
+.look {
+  --black: #120708;
+  --white: #fff;
+  --paper: var(--film);     /* warm photo paper, set in styles.css */
+  --head: 5.5rem;
+  /* Headlines: change these five to restyle every one of them */
+  --head-font: "Mona Sans", "Arial Narrow", sans-serif;
+  --head-width: 125%;
+  --head-weight: 600;
+  --head-space: -.04em;
+  --head-size: .84;
+  font-family: "Mona Sans", "Helvetica Neue", Arial, sans-serif;
+  background: var(--black);
+}
+.look :is(h1, h2, h3), .wide { font-family: var(--head-font); font-stretch: var(--head-width); font-weight: var(--head-weight); letter-spacing: var(--head-space); }
+.look h1 { font-size: calc(clamp(2.4rem, 5.6vw, 5.5rem) * var(--head-size)); line-height: 1; }
+.look main h2 { font-size: calc(clamp(2.25rem, 5vw, 4.75rem) * var(--head-size)); line-height: 1; }
+.look .button { border: 0; padding: .95rem 1.4rem; font-stretch: 125%; font-weight: 600; font-size: .95rem; letter-spacing: -.02em; line-height: 1; background: var(--red); color: #fff; transition: background .2s, color .2s; }
+.look .button:hover { background: #860010; color: #fff; }
+.look main a:hover { color: inherit; text-decoration-thickness: 2px; }
+.look .links { display: flex; flex-wrap: wrap; gap: .5rem 2rem; }
+/* Film grain over the whole page */
+.look::after { content: ""; position: fixed; z-index: 8; inset: -130px; pointer-events: none; background: url("/assets/grain.webp"); opacity: .13; }
+
+/* Header floats over the page and takes its colours from the scene below it */
+.look .site-header { position: sticky; top: 0; z-index: 9; display: grid; grid-template-columns: 1fr auto 1fr; height: var(--head); margin-bottom: calc(-1 * var(--head)); padding-block: 0; border: 0; color: var(--tone-ink); }
+.look .site-header::before { content: ""; position: absolute; inset: 0 0 -1.5rem; z-index: -1; pointer-events: none; background: linear-gradient(var(--tone) 45%, transparent); }
+.look .site-header nav { grid-area: 1 / 1; margin: 0; }
+.look .site-header nav a:hover { color: inherit; box-shadow: inset 0 -2px currentColor; }
+.look .site-header nav a[aria-current] { box-shadow: inset 0 -2px currentColor; }
+.look .wordmark { grid-area: 1 / 2; color: inherit; }
+.look .header-book { grid-area: 1 / 3; justify-self: end; }
+:root { --tone: transparent; --tone-ink: #fff; }
+:root[data-tone="clear"] { --tone: transparent; --tone-ink: #111; }
+:root[data-tone="stage"] { --tone: transparent; --tone-ink: #fff; }
+:root[data-tone="dark"] { --tone: #120708; --tone-ink: #fff; }
+:root[data-tone="light"] { --tone: var(--film); --tone-ink: #111; }
+:root[data-tone="red"] { --tone: #b00214; --tone-ink: #fff; }
+:root[data-tone="light"] .look .wordmark { color: var(--red); }
+/* The header's Book us button glows for a moment every 6 seconds (not on the Book us page itself) */
+.look .header-book { position: relative; }
+@media (prefers-reduced-motion: no-preference) {
+  .look .header-book:not([aria-current])::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; animation: book-glow 6s ease-in-out infinite;
+    box-shadow: 0 0 .6rem #ff5a35, 0 0 1.6rem .2rem #f0231a, 0 0 3rem .5rem rgb(227 25 44 / .7); }
+}
+@keyframes book-glow { 0%, 60%, 100% { opacity: 0; } 78% { opacity: 1; } }
+:root[data-tone="red"] .look .header-book { background: #fff; color: var(--red); }
+:root[data-tone="red"] .look .header-book:hover { background: var(--ink); color: #fff; }
+
+
+/* Videos: a still that home.js or look.js swaps for a player when clicked */
+.video { position: relative; }
+.video img { width: 100%; }
+.play { position: absolute; }
+.play::after { content: ""; position: absolute; inset: 36% 34% 36% 40%; background: #fff; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.video:hover .play { scale: 1.15; }
+.look .video-title { display: block; margin-top: .75rem; line-height: 1.6rem; }
+.video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }
+@media (prefers-reduced-motion: reduce) { .play { transition: none; } }
+
+/* A section with .rises comes up as a soft, out-of-focus corner of the diamond. The section
+   before it needs padding-bottom of --rise plus some air. */
+.look { --soft: max(8vw, 18svh); --rise: calc((15.2vw + var(--soft)) / .953); }
+.rises { position: relative; }
+.rises::before { content: ""; position: absolute; inset: auto 0 calc(100% - 1px); height: var(--rise); pointer-events: none; background: var(--from);
+  --edge-stops: transparent 15.2vw, rgb(0 0 0 / .06) calc(15.2vw + var(--soft) * .2), rgb(0 0 0 / .28) calc(15.2vw + var(--soft) * .4), rgb(0 0 0 / .68) calc(15.2vw + var(--soft) * .65), rgb(0 0 0 / .93) calc(15.2vw + var(--soft) * .85), #000 calc(15.2vw + var(--soft));
+  mask: linear-gradient(162.3deg, var(--edge-stops)) intersect, linear-gradient(197.7deg, var(--edge-stops)); }
+
+/* Sections used on more than one page */
+.dark { --from: var(--black); background: var(--black); color: var(--white); }
+.cream { --from: var(--paper); background: var(--paper); color: var(--ink); }
+.dark, .cream, .ask { position: relative; padding: var(--section) var(--edge); }
+.before-rise { padding-bottom: calc(var(--rise) + 2rem); }
+.dark .quiet { background: none; box-shadow: inset 0 0 0 1.5px #fff; }
+.dark .quiet:hover { background: #fff; color: var(--ink); }
+.ask { background: linear-gradient(var(--black), transparent 40%), radial-gradient(circle at 78% 40%, #f0310f 0, #c4100f 32%, #8a0510 68%, #4d0309); color: #fff; padding-block: clamp(8rem, 16vw, 14rem) clamp(5rem, 10vw, 8rem); }
+.ask > * + * { margin-top: 1.5rem; }
+.look .ask .button { background: #fff; color: var(--red); font-size: 1.2rem; padding: 1.2rem 1.7rem; }
+.look .ask .button:hover { background: var(--ink); color: #fff; }
+
+/* A wide photo across the top of a page. It runs down behind the next section, whose soft
+   corner covers its bottom edge. */
+.photo-hero { position: relative; --shot: max(95svh, 34rem); height: calc(var(--shot) + var(--rise)); background: var(--black); color: #fff; overflow: hidden; }
+.photo-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(18 7 8 / .75), transparent 16%), linear-gradient(to top, rgb(18 7 8 / .9) 34%, rgb(18 7 8 / .55) 52%, transparent 72%); }
+.photo-hero-text { position: absolute; z-index: 1; left: var(--edge); right: var(--edge); bottom: calc(var(--rise) + 2.5rem); }
+.look .photo-hero-text h1 { font-size: calc(clamp(3rem, 9vw, 9rem) * var(--head-size)); }
+.photo-hero-text p { max-width: 32em; margin-top: 1rem; font-size: clamp(1.15rem, 1.7vw, 1.55rem); line-height: 1.4; }
+.photo-hero-text .actions { margin-top: 1.5rem; }
+
+@media (max-width: 52rem), (max-aspect-ratio: 1/1) {
+  /* Phones and upright tablets: a wider view of the photo, with the title below it */
+  .photo-hero { height: auto; padding: var(--head) 0 calc(var(--rise) + 1rem); }
+  .photo-hero > img { position: static; height: 44svh; mask: linear-gradient(transparent, #000 10%, #000 75%, transparent); }
+  .photo-hero::after { content: none; }
+  .photo-hero-text { position: relative; left: 0; right: 0; bottom: 0; margin-top: -1.5rem; padding: 0 var(--edge); }
+}
+
+/* Numbered steps */
+.diamond-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(2.25rem, 4vw, 3.5rem) clamp(1.5rem, 4vw, 4rem); margin-top: clamp(2rem, 4vw, 3.5rem); }
+.diamond-steps li { display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; }
+.diamond-steps .number { display: grid; place-items: center; width: 4rem; height: 4rem; margin-top: -.9rem; background: var(--red); color: #fff; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); font-size: 1.35rem; line-height: 1; }
+.diamond-steps h3 { margin-bottom: .6rem; font-size: clamp(1.3rem, 1.9vw, 1.75rem); }
+.diamond-steps p { font-size: 1.125rem; line-height: 1.5; }
+
+@media (max-width: 52rem) {
+  .look { --head: 4.5rem; }
+  .diamond-steps { grid-template-columns: 1fr; }
+  .look .site-header { display: flex; flex-wrap: wrap; align-content: start; gap: 0 .6rem; padding-block: .75rem; }
+  .look .site-header .wordmark svg { width: 8.5rem; }
+  .look .menu-button { border-color: currentColor; padding: .8rem 1rem; font-size: .95rem; font-stretch: 125%; font-weight: 600; letter-spacing: -.02em; line-height: 1; color: inherit; }
+  .look .site-header nav { gap: 0; margin: .75rem calc(-1 * var(--edge)) 0; flex-basis: calc(100% + 2 * var(--edge)); padding: 0 var(--edge) 1rem; background: var(--tone); }
+  .look .site-header nav a { border-color: currentColor; }
+}
+
+/* Small laptops and tablets: a tighter menu, so it stays clear of the signature */
+@media (min-width: 52.01rem) and (max-width: 68rem) {
+  .look .site-header nav { gap: .7rem; font-size: .95rem; }
+  .look .wordmark svg { width: 8.5rem; }
+}
+
+/* Narrow phones: smaller header buttons, so they stay on one line */
+@media (max-width: 24.3rem) {
+  .look .site-header { column-gap: .4rem; }
+  .look .site-header :is(.menu-button, .header-book) { padding-inline: .7rem; font-size: .82rem; }
+}
+@media (max-width: 22rem) { .look .site-header :is(.menu-button, .header-book) { padding-inline: .5rem; font-size: .8rem; } }
+@media (prefers-reduced-motion: no-preference) {
+  .look::after { animation: grain .9s steps(1) infinite; }
+  /* Photos and covers fade up as they arrive, in browsers that support it */
+  @supports (animation-timeline: view()) {
+    .fade-up { animation: fade-up linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+  }
+}
+@keyframes grain { 0% { translate: 0 0; } 17% { translate: -70px 40px; } 34% { translate: 50px -90px; } 51% { translate: -110px -30px; } 68% { translate: 90px 70px; } 85% { translate: -30px 110px; } }
+@keyframes fade-up { from { opacity: 0; translate: 0 4rem; } }
+@media (scripting: none) { .look:not(.home) .site-header { position: absolute; inset: 0 0 auto; } }

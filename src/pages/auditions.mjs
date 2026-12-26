@@ -1,36 +1,52 @@
-import { esc, each, photo, button, mail } from '../html.mjs';
+import { esc, each, picture, button, mail, steps, LOOK } from '../html.mjs';
 
 export default function auditionsPage({ content, note }) {
   const { auditions: a, faq, site } = content;
   const open = a.status === 'open';
-  const steps = (list) => `<ol class="steps">${each(list, (s) => `<li><strong>${esc(s.title)}</strong><p>${esc(s.text)}</p></li>`)}</ol>`;
+  const next = open ? button(a.signupUrl, 'Sign up to audition') : button(site.social.Instagram, 'Follow us on Instagram');
   return {
     title: 'Auditions',
     description: 'How to audition for Stanford Mixed Company: when auditions happen, how to prepare and what to expect.',
+    pageClass: 'look',
+    head: `${LOOK}
+<link rel="stylesheet" href="/auditions.css">`,
     body: `
-<section class="wrap page-head split">
-  <div>
-    <h1>Audition for Mixed Company</h1>
+<section class="photo-hero" data-tone="stage">
+  ${picture('love-sucks', [1000, 2000], 'The group singing in a line at Love Sucks, arms on each other’s shoulders, under balloons and paper hearts', true)}
+  <div class="photo-hero-text">
+    <h1>Auditions</h1>
     ${open
-      ? `<p class="lead">Auditions for ${esc(a.season)} are open.</p>
-         <dl class="facts"><dt>When</dt><dd>${esc(a.dates)}</dd><dt>Where</dt><dd>${esc(a.location)}</dd></dl>
-         ${button(a.signupUrl, 'Sign up to audition')}`
-      : `<p class="lead">We hold auditions once a year, at the start of fall quarter. Sign-ups open here during New Student Orientation.</p>
-         <p><a href="${esc(site.social.Instagram)}">Follow us on Instagram</a> to hear when they open.</p>`}
+      ? `<p>Auditions for ${esc(a.season)} are open.</p>
+    <dl class="when-where"><div><dt>When</dt><dd>${esc(a.dates)}</dd></div><div><dt>Where</dt><dd>${esc(a.location)}</dd></div></dl>`
+      : '<p>We hold auditions once a year, at the start of fall quarter. Sign-ups open here during New Student Orientation.</p>'}
+    <div class="actions">${next}</div>
   </div>
-  ${photo('New members on the night they joined')}
+</section>
+
+<section class="cream rises before-rise" data-tone="light">
   ${note('This page stays up all year. During audition week, one setting adds the dates, the sign-up button and a bar across every page.')}
+  <h2>Before your audition</h2>
+  ${steps(a.prepare)}
+  <h2 class="second">In the room</h2>
+  ${steps(a.audition)}
 </section>
 
-<section class="wrap split">
-  <div><h2>Before your audition</h2>${steps(a.prepare)}</div>
-  <div><h2>In the room</h2>${steps(a.audition)}</div>
+<section class="dark rises" id="faq" data-tone="dark">
+  <div class="questions">
+    <div class="questions-side">
+      <h2>Questions people ask</h2>
+      <img class="fade-up" src="/assets/show-spring.webp" alt="The group in pink and white, laughing together on stage with flowers" loading="lazy">
+    </div>
+    <div>
+      ${each(faq.slice(1), (q) => `<details><summary>${esc(q.question)}</summary>${each(q.answer, (p) => `<p>${esc(p)}</p>`)}</details>`)}
+    </div>
+  </div>
 </section>
 
-<section class="wrap faq" id="faq">
-  <h2>Questions people ask</h2>
-  ${each(faq.slice(1), (q) => `<details><summary>${esc(q.question)}</summary>${each(q.answer, (p) => `<p>${esc(p)}</p>`)}</details>`)}
-  <p>Something else? Write to ${mail(site.emails.general)}.</p>
+<section class="ask" data-tone="red">
+  <h2>Come sing with us.</h2>
+  <div class="actions">${next}</div>
+  <p>Questions? Write to ${mail(site.emails.general)}.</p>
 </section>`,
   };
 }

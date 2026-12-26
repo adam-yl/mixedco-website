@@ -5,11 +5,11 @@ import { extname } from 'node:path';
 import { renderSite, REDIRECTS } from './src/render.mjs';
 
 const PORT = Number(process.env.PORT ?? 4180);
-const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain' };
+const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.xml': 'application/xml', '.txt': 'text/plain' };
 
 const bar = (path, status, notes) => {
   const link = (key, value, text, on) => `<a href="${path}?${key}=${value}"${on ? ' aria-current="true"' : ''}>${text}</a>`;
-  return `<aside class="wf-bar" aria-label="Wireframe controls"><span>Wireframe</span>
+  return `<aside class="wf-bar" aria-label="Wireframe controls"><span>Preview</span>
 <span>${link('auditions', 'closed', 'Rest of year', status === 'closed')}${link('auditions', 'open', 'Audition week', status === 'open')}</span>
 <span>${link('notes', 'on', 'Notes', notes)}${link('notes', 'off', 'No notes', !notes)}</span></aside>`;
 };
@@ -35,7 +35,7 @@ createServer((req, res) => {
   const notes = !cookie.includes('wf_notes=off');
   try {
     const files = renderSite({ status, preview: notes });
-    const path = url.pathname.endsWith('/') ? `${url.pathname}index.html` : url.pathname;
+    const path = url.pathname.endsWith('/') ? `${url.pathname}index.html` : decodeURIComponent(url.pathname);
     const found = files.has(path);
     if (!found && files.has(`${path}/index.html`)) {
       res.writeHead(302, { Location: `${url.pathname}/` });
@@ -44,7 +44,7 @@ createServer((req, res) => {
     const name = found ? path : '/404.html';
     let body = files.get(name);
     if (name.endsWith('.html')) body = body.replace('</body>', `${bar(found ? url.pathname : '/', status, notes)}\n</body>`);
-    send(found ? 200 : 404, TYPES[extname(name)] ?? 'application/octet-stream', body);
+    send(found ? 200 : 404, TYPES[extname(name).toLowerCase()] ?? 'application/octet-stream', body);
   } catch (error) {
     send(500, 'text/plain', error.message);
   }

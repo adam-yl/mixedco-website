@@ -2,86 +2,407 @@
   {
     "title": "All Things Go",
     "year": 2019,
-    "cover": ""
+    "released": "February 16, 2019",
+    "cover": "album-all-things-go.webp",
+    "spotify": "https://open.spotify.com/album/4OwnXFjrG9uPm42CQKZIUN",
+    "appleMusic": "https://music.apple.com/us/album/all-things-go/1452950697",
+    "tracks": [
+      "Bellyache",
+      "Symphony",
+      "G Train",
+      "I Miss You",
+      "I Saw Her Standing There",
+      "Weight in Gold",
+      "Chicago",
+      "Boy",
+      "From Eden",
+      "Toxic",
+      "I Thought She Knew",
+      "Maroon 9: Harder to Breathe / This Love / Payphone"
+    ]
   },
   {
     "title": "DAYLIGHT",
     "year": 2017,
-    "cover": ""
+    "released": "February 15, 2017",
+    "cover": "album-daylight.webp",
+    "spotify": "https://open.spotify.com/album/2xZjF5YLxKMiROf9EgGyRc",
+    "appleMusic": "https://music.apple.com/us/album/daylight-feat-the-harmonics/1207918665",
+    "tracks": [
+      "Our Own House",
+      "Geronimo",
+      "Hello",
+      "Dreams",
+      "Home",
+      "Blame It On the Girls",
+      "Shut Up and Dance",
+      "Angel of Small Death and the Codeine Scene",
+      "XO",
+      "Somebody to Love (bonus track)"
+    ]
   },
   {
     "title": "Blackout",
     "year": 2014,
-    "cover": ""
+    "released": "November 30, 2014",
+    "cover": "album-blackout.webp",
+    "spotify": "https://open.spotify.com/album/3EmEZis0SgrwxiqNr9kRya",
+    "appleMusic": "https://music.apple.com/us/album/blackout-ep/938366579",
+    "tracks": [
+      "Howl",
+      "Addicted To You",
+      "Interlude 1 (Ripe & Ruin)",
+      "Tell Me Why It Hurts",
+      "Rather Be",
+      "Like a Drum"
+    ]
   },
   {
     "title": "Undeclared",
     "year": 2013,
-    "cover": ""
+    "released": "September 24, 2013",
+    "cover": "album-undeclared.webp",
+    "spotify": "https://open.spotify.com/album/2PQbNyWUrPFmrRTIRWZazs",
+    "appleMusic": "https://music.apple.com/us/album/undeclared-ep/703819955",
+    "tracks": [
+      "Spectrum",
+      "Night Of Your Life",
+      "Too Close",
+      "Mirrors",
+      "One And Only",
+      "If You’re Out There"
+    ]
   },
   {
     "title": "The Rush",
     "year": 2011,
-    "cover": ""
+    "released": "September 6, 2011",
+    "cover": "album-the-rush.webp",
+    "spotify": "https://open.spotify.com/album/4cxaAwyq0y6zSRk3cBHgX8",
+    "appleMusic": "https://music.apple.com/us/album/the-rush/459827388",
+    "tracks": [
+      "The Edge of Glory",
+      "Starlight",
+      "I’ll Be",
+      "The Chain",
+      "Halo",
+      "Wake Up",
+      "Black & Gold",
+      "Soon We’ll Be Found",
+      "Battlefield",
+      "Lovers In Japan",
+      "The Voice Within"
+    ]
   },
   {
     "title": "Yours Truly",
     "year": 2007,
-    "cover": ""
+    "released": "",
+    "cover": "album-yours-truly.webp",
+    "spotify": "https://open.spotify.com/album/4qlsXKuWCCPY7UWXmpKX8F",
+    "appleMusic": "https://music.apple.com/us/album/yours-truly/400303253",
+    "tracks": [
+      "Ready To Go",
+      "When Doves Cry",
+      "No One",
+      "Apologize",
+      "Downfall",
+      "Fired",
+      "Moondance",
+      "Hurt",
+      "Every Time It Rains",
+      "I Will Follow You Into the Dark",
+      "When In Rome"
+    ]
   },
   {
     "title": "Shades of Red",
     "year": 2006,
-    "cover": ""
+    "released": "",
+    "cover": "album-shades-of-red.webp",
+    "spotify": "",
+    "appleMusic": "",
+    "tracks": [
+      "We Are",
+      "Sway",
+      "Lovesong",
+      "Ladder",
+      "Disco Medley",
+      "Stacy’s Mom",
+      "Love Will Come to You",
+      "Such Great Heights",
+      "This Is How a Heart Breaks",
+      "Addicted",
+      "The Walk",
+      "Brighter Than Sunshine",
+      "God Is a DJ"
+    ]
   },
   {
     "title": "A Helluva Lot More Fun",
     "year": 2005,
-    "cover": ""
+    "released": "",
+    "cover": "album-a-helluva-lot-more-fun.webp",
+    "spotify": "https://open.spotify.com/album/4dM0rmuYSNukPXrV7ZrQa2",
+    "appleMusic": "https://music.apple.com/us/album/a-helluva-lot-more-fun-greatest-hits-from-1985-2005/1062175067",
+    "tracks": [
+      "Major Tom",
+      "Blue Skies",
+      "With or Without You",
+      "No More I Love You’s",
+      "Closer To Fine",
+      "Africa",
+      "Holding Out for a Hero",
+      "Life in a Northern Town",
+      "A Sorta Fairytale",
+      "Best I Ever Had",
+      "Why Should I Cry For You",
+      "867-5309/Jenny",
+      "Alone",
+      "A Long December",
+      "Come On Eileen",
+      "Mary",
+      "Road To Nowhere",
+      "Leland’s Island (Live)"
+    ]
   },
   {
     "title": "Tree Museum",
     "year": 2004,
-    "cover": ""
+    "released": "September 28, 2004",
+    "cover": "album-tree-museum.webp",
+    "spotify": "https://open.spotify.com/album/7iNDvEukzcNI6B2bsLQPMr",
+    "appleMusic": "https://music.apple.com/us/album/tree-museum/459864736",
+    "tracks": [
+      "Beautiful Stranger",
+      "Run",
+      "Fallen",
+      "This Love",
+      "A Sorta Fairytale",
+      "Big Yellow Taxi",
+      "You Set Me Free",
+      "Heart of Mine",
+      "The Scientist",
+      "I Miss You",
+      "When I Grow Up",
+      "Beautiful"
+    ]
   },
   {
     "title": "One Light On",
     "year": 2002,
-    "cover": ""
+    "released": "",
+    "cover": "album-one-light-on.webp",
+    "spotify": "",
+    "appleMusic": "",
+    "tracks": [
+      "American Girl",
+      "Hunter",
+      "Goodbye",
+      "Selling the Drama",
+      "Jezebel",
+      "Sweetest Thing",
+      "Can’t Fight the Moonlight",
+      "Torn",
+      "Here’s to the Night",
+      "Perfect Day",
+      "Walk on the Ocean",
+      "Best I Ever Had",
+      "Special",
+      "A Long December"
+    ]
   },
   {
     "title": "The Other Side of Blue",
     "year": 2000,
-    "cover": ""
+    "released": "January 14, 2000",
+    "cover": "album-the-other-side-of-blue.webp",
+    "spotify": "https://open.spotify.com/album/3SvkfAnfT71oBFyEGB3ZRE",
+    "appleMusic": "https://music.apple.com/us/album/the-other-side-of-blue/415062530",
+    "tracks": [
+      "Come On Eileen",
+      "Crush",
+      "With or Without You",
+      "Unpretty",
+      "St. Teresa",
+      "Someday",
+      "Listen to Your Heart",
+      "Ghost",
+      "Fastlove",
+      "We Belong",
+      "The Mummer’s Dance",
+      "Flood",
+      "Crazy For You",
+      "Let Me Go",
+      "Mary"
+    ]
   },
   {
     "title": "TheBus",
     "year": 1998,
-    "cover": ""
+    "released": "",
+    "cover": "album-thebus.webp",
+    "spotify": "https://open.spotify.com/album/6UJM1gUX61X27XYJjN3jq5",
+    "appleMusic": "https://music.apple.com/us/album/thebus/1847069591",
+    "tracks": [
+      "Santeria",
+      "Spiderwebs",
+      "Alone",
+      "If I Ever Lose My Faith In You",
+      "Blue Skies",
+      "Sixth Avenue Heartache",
+      "Virtual Insanity",
+      "Techno Medley II",
+      "Leeds / Redemption Song",
+      "Fear",
+      "Tonight, Tonight",
+      "Orinoco Flow",
+      "Holding Out for a Hero",
+      "Eclipse"
+    ]
   },
   {
     "title": "mean say love",
     "year": 1996,
-    "cover": ""
+    "released": "",
+    "cover": "album-mean-say-love.webp",
+    "spotify": "https://open.spotify.com/album/4llJYL32L9bZMkKVRGSUXW",
+    "appleMusic": "https://music.apple.com/us/album/mean-say-love-feat-bill-hare/1847069233",
+    "tracks": [
+      "Interstate Love Song",
+      "Take On Me",
+      "No More I Love You’s",
+      "Roam",
+      "Don’t Dream It’s Over",
+      "Techno Medley",
+      "Possession",
+      "The Sign",
+      "Better Man",
+      "Carnival",
+      "Total Eclipse Of The Heart",
+      "Satellite",
+      "Tainted Love",
+      "You Oughta Know",
+      "Why Should I Cry For You"
+    ]
   },
   {
     "title": "Dogs and Cats Living Together",
     "year": 1994,
-    "cover": ""
+    "released": "",
+    "cover": "album-dogs-and-cats.webp",
+    "spotify": "",
+    "appleMusic": "",
+    "tracks": [
+      "Footloose",
+      "Life in a Northern Town",
+      "The Homecoming Queen’s Got a Gun",
+      "Can’t We Be Friends",
+      "Enviropella",
+      "Seven Days",
+      "Stupid Cupid",
+      "Galileo",
+      "The Lightbulb Songtro",
+      "Under African Skies",
+      "Dinner Bell",
+      "Africa",
+      "We Can Work It Out",
+      "All for Love",
+      "We Belong",
+      "Solsbury Hill",
+      "Resume Mucho",
+      "The Offbeat of Avenues",
+      "Outbound Plane",
+      "The Pc Love Song",
+      "We Were Meant to Be Together",
+      "Technopella",
+      "Midnight Confessions",
+      "Try a Little Tenderness"
+    ]
   },
   {
     "title": "Unanimous",
     "year": 1992,
-    "cover": ""
+    "released": "",
+    "cover": "album-unanimous.webp",
+    "spotify": "https://open.spotify.com/album/5uUYXxsTJ4JDqWn8YQOWKV",
+    "appleMusic": "https://music.apple.com/us/album/unanimous/1060912425",
+    "tracks": [
+      "This Is The Life",
+      "Short People",
+      "When I’m 64",
+      "In Your Eyes",
+      "The Sweater",
+      "Major Tom",
+      "I Can’t Make You Love Me",
+      "Helmet",
+      "All Blues",
+      "And She Was",
+      "867-5309/Jenny",
+      "Up On The Roof / On Broadway",
+      "Mrs. Robinson",
+      "Particle Man",
+      "Heavenly",
+      "Freeze Frame",
+      "Mad About You",
+      "I’m Sorry (The PMS Song)",
+      "Radio Song",
+      "Blackbird"
+    ]
   },
   {
     "title": "Doing Strange Things in the Name of Art",
     "year": 1990,
-    "cover": ""
+    "released": "",
+    "cover": "album-doing-strange-things.webp",
+    "spotify": "https://open.spotify.com/album/4ngUQsjsCqu6Te6OohqQel",
+    "appleMusic": "https://music.apple.com/us/album/doing-strange-things-in-the-name-of-art/1059518556",
+    "tracks": [
+      "Somebody To Love",
+      "Lonesome Loser",
+      "Closer To Fine",
+      "Coal Mine",
+      "Babe",
+      "Kiss Him Goodbye",
+      "We Close Our Eyes",
+      "Rudolph",
+      "I Feel Good",
+      "Sometimes a Fantasy",
+      "You’re My Best Friend",
+      "Shop Around",
+      "Leland’s Island",
+      "I Call Your Name",
+      "The Logical Song",
+      "One More Minute",
+      "Leave It",
+      "Lonesome Road"
+    ]
   },
   {
     "title": "The Loudest Voice Wins",
     "year": 1987,
-    "cover": ""
+    "released": "",
+    "cover": "album-the-loudest-voice-wins.webp",
+    "spotify": "https://open.spotify.com/album/3lYoAfeFy6ieRPTQAa3jDt",
+    "appleMusic": "",
+    "tracks": [
+      "Rockin’ Robin",
+      "Heartache Tonight",
+      "Wonderful World",
+      "Is That Love",
+      "Takin’ It to the Streets",
+      "Don’t Slip Away",
+      "Earth Angel",
+      "Road To Nowhere",
+      "Is She Really Going Out With Him?",
+      "The Long And Winding Road",
+      "Shop Around",
+      "Under Pressure",
+      "Space Oddity",
+      "Peanuts",
+      "I Call Your Name",
+      "She Blinded Me With Science",
+      "Leland’s Island"
+    ]
   }
 ]

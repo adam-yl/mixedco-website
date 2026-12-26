@@ -2,7 +2,7 @@
 // instead of a broken page.
 import { readFileSync } from 'node:fs';
 
-const FILES = ['site', 'auditions', 'members', 'alumni', 'repertoire', 'albums', 'faq', 'history'];
+const FILES = ['site', 'auditions', 'members', 'alumni', 'repertoire', 'albums', 'faq', 'history', 'bio', 'same-person'];
 export const VOICES = ['Soprano', 'Alto', 'Tenor', 'Baritone', 'Bass'];
 
 export function loadContent(dir = new URL('../content/', import.meta.url)) {
@@ -15,12 +15,13 @@ export function loadContent(dir = new URL('../content/', import.meta.url)) {
       throw new Error(`content/${name}.json is not valid JSON. Look for a missing or extra comma or quote. (${error.message})`);
     }
   }
+  content.samePerson = content['same-person'];
   const problems = check(content);
   if (problems.length) throw new Error(`Please fix the content files:\n- ${problems.join('\n- ')}`);
   return content;
 }
 
-export function check({ site, auditions, members, alumni, repertoire }) {
+export function check({ site, auditions, members, alumni, repertoire, samePerson = {} }) {
   const problems = [];
   const isLink = (url) => /^https:\/\/\S+$/.test(url ?? '');
   if (!['open', 'closed'].includes(auditions.status)) {
@@ -42,6 +43,10 @@ export function check({ site, auditions, members, alumni, repertoire }) {
     for (const line of g.members) {
       if (!/^[^,]+, \S/.test(line)) problems.push(`alumni.json, ${g.years}: write "${line}" as "Name, Voice part"`);
     }
+  }
+  const listed = new Set([...members.members.map((m) => m.name), ...alumni.flatMap((g) => g.members.map((line) => line.split(', ')[0]))]);
+  for (const name of Object.entries(samePerson).flat()) {
+    if (!listed.has(name)) problems.push(`same-person.json: "${name}" is not in alumni.json or members.json`);
   }
   for (const s of repertoire) {
     if (!s.title || !s.artist) problems.push(`repertoire.json: "${s.title || s.artist}" needs both a title and an artist`);

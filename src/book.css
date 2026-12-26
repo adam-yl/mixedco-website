@@ -1,0 +1,32 @@
+/* Book us page */
+.book-hero { position: relative; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: var(--gap); min-height: calc(100svh + var(--rise) * .55); padding: calc(var(--head) + 1.5rem) var(--edge) calc(var(--rise) * .8); color: #fff;
+  background: radial-gradient(circle at 74% 38%, #f0310f 0, #c4100f 30%, #8a0510 62%, #4d0309); }
+.look .book-hero h1 { font-size: calc(clamp(3rem, 9vw, 9rem) * var(--head-size)); }
+.book-hero p { max-width: 24em; margin-top: 1.4rem; font-size: clamp(1.2rem, 1.9vw, 1.75rem); line-height: 1.35; }
+.book-hero .occasions { font-size: clamp(1.1rem, 1.5vw, 1.375rem); }
+/* The photo in the logo's diamond, glowing from behind, as at the end of the home page */
+.diamond-photo { position: relative; justify-self: center; width: min(100%, 74svh); aspect-ratio: 1; filter: drop-shadow(0 0 .5rem rgb(255 200 175 / .8)) drop-shadow(0 0 3rem rgb(255 80 40 / .8)); }
+/* book.js turns the diamond like a coin and changes the photo while it is edge-on */
+.spin { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; background: #fff; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); cursor: pointer; }
+.spin img { width: 100%; height: 100%; object-fit: cover; clip-path: polygon(50% 4.2%, 95.8% 50%, 50% 95.8%, 4.2% 50%); }
+.spin:focus-visible { outline: none; background: #111; }
+
+.booking { display: grid; grid-template-columns: 1.25fr 1fr; align-items: start; gap: clamp(3rem, 7vw, 7rem); }
+.booking > *, .pair > * { min-width: 0; }
+.look .booking h2 { font-size: calc(clamp(1.9rem, 3.4vw, 3.25rem) * var(--head-size)); }
+.booking .diamond-steps { grid-template-columns: 1fr; }
+.enquiry label { font-weight: 600; font-size: 1.1rem; }
+.enquiry > * + * { margin-top: 1.5rem; }
+.enquiry :is(input, select, textarea) { min-height: 3.4rem; margin-top: .5rem; padding: .8rem 1rem; border: 1.5px solid var(--ink); background: #fbf5e9; font-size: 1.1rem; }
+.enquiry :is(input, select, textarea):focus-visible { outline-offset: 0; }
+.look .enquiry .button { padding: 1.2rem 1.7rem; font-size: 1.15rem; }
+
+.book-past { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem clamp(2rem, 6vw, 6rem); }
+.look .book-past h2 { font-size: calc(clamp(1.9rem, 3.8vw, 3.75rem) * var(--head-size)); }
+.book-past p { margin-top: 1.25rem; font-size: clamp(1.15rem, 1.6vw, 1.5rem); line-height: 1.45; }
+
+@media (max-width: 52rem) {
+  .book-hero { grid-template-columns: 1fr; min-height: 0; padding-bottom: calc(var(--rise) + 1rem); }
+  .diamond-photo { width: min(100%, 24rem); margin-top: 1rem; }
+  .booking, .book-past { grid-template-columns: 1fr; }
+}

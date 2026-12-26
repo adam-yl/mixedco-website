@@ -2,7 +2,7 @@
 
 The website of [Stanford Mixed Company](https://www.instagram.com/stanfordmixedco/), Stanford's oldest all-gender, all-genre a cappella group. It is a static site with no website builder and no installed packages, so there is nothing to pay for or keep updated except the domain name.
 
-**Status: wireframe.** The structure and text are in place. Photos and visual design come next.
+**Status: in design.** The home page has its new look. The other pages are still wireframes.
 
 ## Updating the site
 
@@ -27,8 +27,9 @@ The preview has a blue bar at the bottom that switches between the normal site a
 | `content/` | Names, songs, albums, officers, audition details |
 | `src/pages/` | The layout of each page |
 | `src/styles.css` | How it looks |
+| `src/home.css`, `src/home.js` | The home page's look and scrolling |
 | `src/assets/` | Images the site uses |
-| `Branding/` | Original logo files |
+| `Branding/` | The brand set and the original logo files |
 | `docs/` | Guides for whoever runs the site next |
 
 ## Credits

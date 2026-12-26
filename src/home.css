@@ -1,0 +1,199 @@
+/* Home page. The base rules lay everything out as a normal page. The block
+   marked MOTION pins the scenes and ties them to scrolling; visitors who ask
+   for reduced motion, or have scripts off, get the normal page. */
+
+.home {
+  /* Opening: background, text, signature and button */
+  --open-back: radial-gradient(circle at 50% 56%, #ff8a66 0, #f0a994 26%, color-mix(in srgb, #f0a994 10%, var(--film)) 60%, var(--film) 100%);
+  --open-ink: #111;
+  --open-mark: #b00214;
+}
+.scene, .bio, .watch, .live { position: relative; }
+.home .rises::before { display: none; }
+.stage { position: relative; overflow: hidden; }
+.watch { background: var(--black); color: var(--white); }
+.watch { background: radial-gradient(70rem 34rem at 50% 38rem, #5a0a0d, #230709 55%, #120708); }
+.bio, .records, .live, .finale { background: var(--paper); color: var(--ink); }
+.home .opening .quiet { background: none; box-shadow: inset 0 0 0 1.5px #fff; }
+.home .opening .quiet:hover { background: #fff; color: var(--ink); }
+:root[data-tone="clear"] .home { --tone-ink: var(--open-ink); }
+:root[data-tone="clear"] .home .wordmark { color: var(--open-mark); }
+:root[data-mark="white"] .home .wordmark.wordmark { color: #fff; }
+.home .finale .button { background: #fff; color: var(--red); }
+.home .finale .button:hover { background: var(--ink); color: #fff; }
+.corner, .year-made { font-family: var(--head-font); font-stretch: var(--head-width); font-weight: var(--head-weight); letter-spacing: var(--head-space); }
+
+/* 1. Opening. The diamond is the official flat logo: solid red, solid white.
+   It is lit from behind: the glow is
+   the red halo that bright light leaves on film. */
+.opening { --cy: calc(50% + 4.2rem); --r: min(50svh - 7.4rem, 43vw); }
+.opening .stage { background: var(--open-back); color: #fff; }
+.corner { color: var(--open-ink); }
+.opening-mark { position: relative; height: 100svh; }
+.diamond-frame, .diamond-red { position: absolute; inset: 0; clip-path: polygon(50% calc(var(--cy) - var(--d)), calc(50% + var(--d)) var(--cy), 50% calc(var(--cy) + var(--d)), calc(50% - var(--d)) var(--cy)); }
+.diamond-frame { --d: var(--r); background: #fff; }
+.diamond-red { --d: calc(var(--r) * .915); background: var(--red); }
+.diamond-glow { position: absolute; left: 50%; top: var(--cy); width: calc(var(--r) * 1.38); aspect-ratio: 1; translate: -50% -50%; rotate: 45deg; background: #ff5a35; box-shadow: 0 0 .5rem .1rem rgb(255 214 196 / .9), 0 0 2rem .4rem rgb(255 110 70 / .8), 0 0 6rem 1.5rem rgb(255 52 24 / .7), 0 0 15rem 5rem rgb(255 34 14 / .45); }
+.diamond-clef { position: absolute; left: 50%; top: var(--cy); width: calc(var(--r) * 2); translate: -50% -50%; }
+.corner { position: absolute; bottom: max(var(--edge), 3.5rem); font-size: calc(clamp(1.1rem, 1.9vw, 1.75rem) * var(--head-size)); line-height: 1.1; }
+.corner-left { left: var(--edge); }
+.corner-right { right: var(--edge); }
+/* Wide screens: centred in the space on either side of the diamond */
+@media (min-aspect-ratio: 5/4) and (min-width: 52rem) {
+  .corner { top: var(--cy); bottom: auto; width: calc(50% - var(--r)); translate: 0 -50%; text-align: center; font-size: calc(clamp(1.2rem, 2.1vw, 2.2rem) * var(--head-size)); }
+  .corner-left { left: 0; }
+  .corner-right { right: 0; }
+}
+.opening-view { position: relative; height: 100svh; min-height: 34rem; }
+.opening-photo, .opening-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 52% 0; }
+.opening-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(18 7 8 / .6), transparent 22%), linear-gradient(to top, rgb(18 7 8 / .95) 6%, rgb(18 7 8 / .78) 22%, transparent 46%); }
+.opening-text { color: #fff; position: absolute; left: var(--edge); right: var(--edge); bottom: 4rem; display: grid; grid-template-columns: 1fr 25rem; align-items: end; gap: 1rem var(--gap); }
+.opening-text .actions { margin-top: 1.1rem; }
+.opening-text h1 { font-size: calc(clamp(2.4rem, 4.3vw, 5rem) * var(--head-size)); }
+.opening-text p { font-size: clamp(1.1rem, 1.5vw, 1.375rem); }
+
+/* 2. Bio */
+.bio { padding: var(--section) var(--edge); }
+.bio-intro { display: grid; grid-template-columns: 1fr 1.5fr; gap: 1.5rem var(--gap); }
+.bio-intro p { max-width: 30em; font-size: clamp(1.25rem, 1.9vw, 1.75rem); line-height: 1.35; }
+.bio p + p { margin-top: 1em; }
+.bio .bio-intro .links { margin-top: 1.75rem; font-size: 1.1rem; }
+.bio em { font-style: normal; font-weight: 600; }
+
+/* 3. Music: videos, the single and a player */
+.watch { padding: 4rem var(--edge) var(--section); }
+.watch h2 { max-width: 9em; margin: 0 auto clamp(2rem, 5vw, 4rem); text-align: center; }
+.main-video { max-width: min(72rem, 125svh); margin-inline: auto; }
+.main-video + .main-video { margin-top: 3rem; }
+.cover img { width: 100%; }
+.cover { width: min(100%, 30rem); justify-self: center; }
+.main-video::before { content: ""; position: absolute; inset: 8% 4% 14%; background: #ff2f12; filter: blur(5rem); opacity: .38; }
+.main-video > * { position: relative; }
+.main-video > .play { position: absolute; left: 50%; bottom: calc(50% + .8rem); translate: -50% 50%; width: clamp(3.5rem, 7vw, 6rem); aspect-ratio: 1; background: var(--red); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); transition: scale .25s; }
+.watch-more { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: var(--gap); max-width: min(72rem, 125svh); margin: clamp(3rem, 7vw, 6rem) auto 0; }
+.watch-more p { font-size: clamp(1.25rem, 2.1vw, 1.9rem); line-height: 1.3; }
+
+.home .watch h3 { font-size: calc(clamp(1.9rem, 3.6vw, 3.4rem) * var(--head-size)); line-height: 1; }
+.watch-more .release > * + * { margin-top: 1.25rem; }
+.watch-more .links { font-size: 1.1rem; }
+.listen { display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; gap: var(--gap); max-width: min(72rem, 125svh); margin: clamp(3rem, 7vw, 6rem) auto 0; }
+.listen iframe { display: block; width: 100%; border: 0; border-radius: 12px; /* the player's own corners */ }
+.listen ul { margin-top: 1.25rem; font-size: clamp(1.25rem, 2.1vw, 1.9rem); line-height: 1.6; }
+
+/* 4. Albums, placed on a staff like a tune */
+.records { padding-top: var(--section); }
+.records-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 1rem 2rem; padding: 0 var(--edge); }
+.strip { --cover: min(36svh, 60vw); overflow-x: auto; margin-top: 2rem; }
+.strip ol { display: flex; gap: clamp(1.5rem, 4vw, 4rem); width: max-content; padding: 0 var(--edge) 2rem; background: repeating-linear-gradient(var(--line) 0 1px, transparent 1px 5svh) 0 6svh / 100% calc(20svh + 1px) no-repeat; }
+.strip li { width: var(--cover); padding-top: calc(var(--n) * 3.5svh); line-height: 1.25; }
+.strip img { width: 100%; aspect-ratio: 1; object-fit: cover; box-shadow: 0 .15rem .3rem rgb(40 10 15 / .3), 0 1.2rem 2rem rgb(40 10 15 / .28); }
+.strip span { display: block; }
+.year-made { margin-top: 1.1rem; color: var(--red); font-size: calc(clamp(1.75rem, 3vw, 2.75rem) * var(--head-size)); line-height: 1.1; }
+
+/* 5. Shows */
+.live { padding: var(--section) var(--edge); }
+.live ul { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 5vw, 4rem) var(--gap); margin-top: clamp(2rem, 4vw, 3.5rem); }
+.live li > :first-child { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.live .photo { border: 0; background: #dccbab; color: var(--ink); }
+.live .photo span { background: none; }
+.live h3 { margin: 1.4rem 0 .5rem; font-size: calc(clamp(1.9rem, 3.2vw, 3.25rem) * var(--head-size)); line-height: 1; color: var(--red); }
+.live .when { font-size: clamp(1.1rem, 1.5vw, 1.375rem); }
+
+/* 6. Booking: the diamond comes back and fills the screen */
+.finale { --cy: 50%; --r: min(30svh, 34vw); color: #fff; }
+.finale-red { position: absolute; inset: 0; background: var(--red); }
+.finale .diamond-glow { display: none; }
+.finale-clef { display: none; }
+.finale-content::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle at 74% 50%, #f0310f 0, #c4100f 30%, #8a0510 65%, #4d0309); }
+.finale-content { z-index: 0; position: relative; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: var(--gap); min-height: 100svh; padding: var(--head) var(--edge) 4rem; }
+.finale-text > * + * { margin-top: 1.4rem; }
+.home .finale-text h2 { font-size: calc(clamp(2.6rem, 6.4vw, 6.5rem) * var(--head-size)); }
+.finale .occasions { font-size: clamp(1.2rem, 1.8vw, 1.6rem); line-height: 1.35; }
+.home .finale .button { font-size: 1.2rem; padding: 1.2rem 1.7rem; }
+.finale-photo { justify-self: center; width: min(100%, 78svh); aspect-ratio: 1; filter: drop-shadow(0 0 .5rem rgb(255 200 175 / .8)) drop-shadow(0 0 3rem rgb(255 80 40 / .8)); }
+.finale-photo::before { content: ""; position: absolute; inset: 0; background: #fff; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.finale-photo { position: relative; }
+.finale-photo img { position: relative; width: 100%; height: 100%; object-fit: cover; clip-path: polygon(50% 4.2%, 95.8% 50%, 50% 95.8%, 4.2% 50%); }
+
+@media (max-width: 52rem) {
+  .opening { --r: min(50svh - 10rem, 44vw); }
+  .opening-text { grid-template-columns: 1fr; bottom: 5.5rem; }
+  .bio-intro,   .watch-more, .listen, .live ul { grid-template-columns: 1fr; }
+  .finale-content { grid-template-columns: 1fr; align-content: center; gap: 1.5rem; }
+  .finale-photo { order: -1; width: min(72vw, 31svh); }
+  .finale-text > * + * { margin-top: .9rem; }
+}
+
+/* MOTION. Each line below reads as: start point, then how long it takes,
+   both as a share of the scene's scroll (--p runs from 0 to 1). */
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (min-height: 34rem) {
+  .scene { --p: 0; }
+  .scene > .stage { position: sticky; top: 0; height: 100svh; min-height: 0; }
+  :is(.opening-text, .finale-content):focus-within { opacity: 1 !important; }
+
+  /* Scene changes. The next scene rises as a soft, out-of-focus corner of the diamond:
+     two blurred edges that meet in the middle. --rise is how far it reaches up. */
+  .home { --soft: max(14vw, 34svh); --rise: calc((15.2vw + var(--soft)) / .953); }
+  .home .rises::before { display: block; }
+  .bio, .records { --from: var(--paper); }
+  .watch { --from: var(--black); }
+  .bio { padding-bottom: calc(var(--rise) + 2rem); }
+
+  /* The stage photo stays put for one more screen while it blurs and fades into the
+     paper. --out runs from 0 to 1 as that happens. */
+  .opening { --out: 0; }
+  .opening + .bio { margin-top: calc(-100svh + var(--rise)); }
+  .opening .stage::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: var(--paper); opacity: calc(var(--out) * var(--out) * (3 - 2 * var(--out))); }
+  .opening-photo img { filter: blur(calc(var(--out) * 1.5rem)); }
+
+  .opening { height: 480svh;
+    --fade: clamp(0, (var(--p) - .06) / .22, 1);
+    --grow: clamp(0, (var(--p) - .1) / .5, 1);
+    --text: clamp(0, (var(--p) - .58) / .14, 1); }
+  .opening .stage { --size: calc(var(--r) + var(--grow) * var(--grow) * (52vw + 54svh - var(--r))); }
+  .opening-mark, .opening-view { position: absolute; inset: 0; height: auto; min-height: 0; }
+  .opening-mark { position: static; }
+  .opening { --cy: calc(50% + 4.2rem * (1 - var(--grow))); }
+  .opening .diamond-glow { opacity: calc(1 - var(--grow) * 2.5); width: calc(var(--size) * 1.38); }
+  .diamond-frame { --d: var(--size); }
+  .diamond-red { --d: calc(var(--size) - var(--r) * .085); z-index: 2; opacity: calc(1 - var(--fade)); }
+  .diamond-clef { z-index: 2; opacity: calc(1 - var(--fade) * 1.3); scale: calc(1 + var(--grow) * 1.5); }
+  .corner { z-index: 2; opacity: calc(1 - var(--p) * 12); }
+  .opening-photo { --d: calc(var(--size) - var(--r) * .085); clip-path: polygon(50% calc(var(--cy) - var(--d)), calc(50% + var(--d)) var(--cy), 50% calc(var(--cy) + var(--d)), calc(50% - var(--d)) var(--cy)); }
+  .opening-photo img { scale: calc(1.22 - var(--grow) * .22 + var(--out) * .1); }
+  .opening-photo::after { opacity: var(--text); }
+  .opening-text { opacity: calc(var(--text) - var(--out) * 2.2); translate: 0 calc((1 - var(--text)) * 4rem); }
+
+  /* The signature opens large and settles into the header. --open is set by home.js. */
+  .home .wordmark { align-self: start; }
+  .home .wordmark svg { --k: calc(1 - var(--open, 0)); width: calc(12.5rem + (min(38vw, 62svh, 40rem) - 12.5rem) * var(--k)); margin-top: 1.1rem; }
+
+  /* Videos and show photos fade up as they arrive */
+  .watch { padding-bottom: calc(var(--rise) + 4rem); }
+  [data-enter] { --e: 0; --in: clamp(0, (var(--e) - .04) / .3, 1); opacity: var(--in); translate: 0 calc((1 - var(--in)) * 5rem); }
+
+  .records { height: 460svh; padding-top: 0; }
+  .records .stage { display: flex; flex-direction: column; justify-content: center; padding-top: var(--head); }
+  .strip { overflow: hidden; }
+  .strip ol { translate: calc(-1 * var(--travel, 0px) * clamp(0, (var(--p) - .06) / .88, 1)); }
+
+  .finale { height: 300svh;
+    --grow: clamp(0, (var(--p) - .08) / .4, 1);
+    --text: clamp(0, (var(--p) - .46) / .14, 1); }
+  .finale .diamond-glow { display: block; z-index: -1; opacity: calc(1 - var(--grow) * 3); }
+  /* Fades the glow out at the top, so it isn't cut off in a straight line */
+  .finale .stage::before { content: ""; position: absolute; inset: 0 0 auto; height: 24svh; background: linear-gradient(var(--paper), transparent); }
+  .finale-red { --d: calc(var(--r) + var(--grow) * var(--grow) * (52vw + 52svh)); clip-path: polygon(50% calc(50% - var(--d)), calc(50% + var(--d)) 50%, 50% calc(50% + var(--d)), calc(50% - var(--d)) 50%); }
+  .finale-clef { display: block; position: absolute; left: 50%; top: 50%; width: min(60svh, 68vw); translate: -50% -50%; opacity: calc(1 - var(--grow) * 2.2); scale: calc(1 + var(--grow)); }
+  .finale-content { height: 100%; min-height: 0; opacity: var(--text); }
+  .finale-text { translate: 0 calc((1 - var(--text)) * 3rem); }
+  .finale-photo { scale: calc(.7 + var(--text) * .3); }
+}
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) and (min-height: 34rem) and (max-width: 52rem) {
+  .home .wordmark { position: relative; align-self: auto; width: 8.5rem; height: 2.7rem; }
+  .home .site-header .wordmark svg { position: absolute; margin: 0; left: calc((9vw - var(--edge)) * var(--k) * var(--k)); top: calc(.35rem + 4.4rem * min(1, var(--k) * 2.5)); width: calc(8.5rem + (82vw - 8.5rem) * var(--k) * var(--k)); max-width: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .opening .diamond-glow { animation: light-up 1s ease-out; }
+}
+@keyframes light-up { from { opacity: 0; } }

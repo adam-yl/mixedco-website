@@ -6,19 +6,19 @@
       "name": "Gigi Boostanfar",
       "year": "’28",
       "voice": "Soprano",
-      "photo": ""
+      "photo": "member-gigi-boostanfar.webp"
     },
     {
       "name": "Mia Grace Davis",
       "year": "’27",
       "voice": "Soprano",
-      "photo": ""
+      "photo": "member-mia-grace-davis.webp"
     },
     {
       "name": "Angelina Sorensen",
       "year": "’28",
       "voice": "Soprano",
-      "photo": ""
+      "photo": "member-angelina-sorensen.webp"
     },
     {
       "name": "Eleanor Iverson",
@@ -36,13 +36,13 @@
       "name": "Sam Arias",
       "year": "’27",
       "voice": "Alto",
-      "photo": ""
+      "photo": "member-sam-arias.webp"
     },
     {
       "name": "Rachel Youngwood",
       "year": "’28",
       "voice": "Alto",
-      "photo": ""
+      "photo": "member-rachel-youngwood.webp"
     },
     {
       "name": "Eliana Kim",
@@ -60,37 +60,39 @@
       "name": "Kyle Hon Chan",
       "year": "’28",
       "voice": "Tenor",
-      "photo": ""
+      "note": "Vocal percussion",
+      "photo": "member-kyle-hon-chan.webp"
     },
     {
       "name": "Dylan Frake",
       "year": "’29",
       "voice": "Tenor",
-      "photo": ""
+      "photo": "member-dylan-frake.webp"
     },
     {
       "name": "Adam Liao",
       "year": "’29",
       "voice": "Tenor",
-      "photo": ""
+      "photo": "member-adam-liao.webp"
     },
     {
       "name": "Weber Lin",
       "year": "’27",
       "voice": "Tenor",
-      "photo": ""
+      "note": "Vocal percussion",
+      "photo": "member-weber-lin.webp"
     },
     {
       "name": "Joseph Ho",
       "year": "’28",
       "voice": "Baritone",
-      "photo": ""
+      "photo": "member-joseph-ho.webp"
     },
     {
       "name": "Ivan Ho",
       "year": "’29",
       "voice": "Baritone",
-      "photo": ""
+      "photo": "member-ivan-ho.webp"
     },
     {
       "name": "Sidh Shroff",
@@ -108,7 +110,7 @@
       "name": "Edwin Hernandez",
       "year": "’29",
       "voice": "Bass",
-      "photo": ""
+      "photo": "member-edwin-hernandez.webp"
     }
   ]
 }

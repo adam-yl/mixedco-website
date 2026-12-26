@@ -1,0 +1,30 @@
+/* Gallery page: a wall of posters, newest first, read left to right */
+.gallery { padding-top: calc(var(--head) + clamp(2.5rem, 6vw, 5rem)); background: radial-gradient(circle at 80% 0, #6b0b10 0, #2a080a 28rem, transparent 60rem), var(--black); }
+.look .gallery h1 { font-size: calc(clamp(3rem, 9vw, 9rem) * var(--head-size)); }
+.wall { --gap: clamp(.75rem, 1.3vw, 1.25rem); display: grid; grid-template-columns: repeat(4, 1fr); align-items: center; gap: var(--gap); margin-top: clamp(2rem, 4vw, 3.5rem); }
+.wall img { width: 100%; height: auto; }
+.wall a { display: block; transition: scale .25s, box-shadow .25s; }
+.wall a:is(:hover, :focus-visible) { position: relative; z-index: 1; scale: 1.025; box-shadow: 0 0 .4rem rgb(255 150 110 / .9), 0 0 2.6rem rgb(255 60 25 / .75); }
+.blank { display: grid; place-items: center; background: #3b090d; color: #7d1a20; }
+.blank svg { width: 60%; }
+
+/* One poster, full size */
+html:has(dialog[open]) { overflow: hidden; }
+.poster { max-width: none; max-height: none; padding: 0; border: 0; background: none; overflow: visible; }
+.poster::backdrop { background: rgb(18 7 8 / .92); }
+.poster img { max-width: min(92vw, 70rem); max-height: 90vh; width: auto; height: auto; box-shadow: 0 0 1rem rgb(255 150 110 / .5), 0 0 7rem rgb(255 60 25 / .5); }
+.poster button { position: fixed; width: 3rem; height: 3rem; border: 0; background: var(--red); cursor: pointer; }
+.poster button:hover { background: #860010; }
+.poster .close { top: 1rem; right: 1rem; }
+.poster .close::before, .poster .close::after { content: ""; position: absolute; left: 25%; top: calc(50% - 1px); width: 50%; height: 2px; background: #fff; rotate: 45deg; }
+.poster .close::after { rotate: -45deg; }
+.poster .turn { top: calc(50% - 1.5rem); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.poster .back { left: 1rem; }
+.poster .on { right: 1rem; }
+.poster .turn::before { content: ""; position: absolute; inset: 36%; border: solid #fff; border-width: 2px 2px 0 0; rotate: 45deg; }
+.poster .back::before { rotate: -135deg; }
+.poster :focus-visible { outline-color: #fff; }
+
+@media (max-width: 70rem) { .wall { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 52rem) { .wall { grid-template-columns: repeat(2, 1fr); } .poster .turn { top: auto; bottom: 1rem; } }
+@media (prefers-reduced-motion: reduce) { .wall a { transition: none; } }
